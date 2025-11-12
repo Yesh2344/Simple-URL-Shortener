@@ -1,4 +1,5 @@
 # Minor edit
+# Minor edit
 <?php
 
 // Configuration settings
