@@ -1,5 +1,6 @@
 <?php
 
+# Added comment
 namespace App;
 
 /**
