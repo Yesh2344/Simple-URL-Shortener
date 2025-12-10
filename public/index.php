@@ -2,6 +2,7 @@
 <?php
 
 require_once __DIR__ . '/../vendor/autoload.php';
+# Added comment
 require_once __DIR__ . '/../config.php';
 
 use App\isValidUrl;
