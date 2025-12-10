@@ -46,6 +46,7 @@ function getUrlMappings(string $dataFile): array
             $parts = explode(',', $line, 2);
             if (count($parts) === 2) {
                 $mappings[$parts[0]] = $parts[1];
+# Added comment
             }
         }
     }
