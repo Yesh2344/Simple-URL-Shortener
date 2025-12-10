@@ -8,6 +8,7 @@ namespace App;
  *
  * @param string $url The URL to validate.
  * @return bool True if the URL is valid, false otherwise.
+# Added comment
  */
 function isValidUrl(string $url): bool
 {
