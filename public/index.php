@@ -39,6 +39,7 @@ if ($short_code) {
 
             if ($custom_code) {
                 if (isset($mappings[$custom_code])) {
+# Added comment
                     $error = "Custom code already exists. Please choose another.";
                 } else {
                     $short_code = $custom_code;
